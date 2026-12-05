@@ -100,6 +100,8 @@ The contents below are organized in the order of the puzzle types listed on the 
 
 ### Killer Sudoku
 
+- [Killer Sudoku Cage Combinations Cheat Sheet](https://puzzlefern.com/guides/killer-sudoku-cheat-sheet-combinations/) - Reference table of unique sum-to-digit combinations for 2-to-9-cell Killer Sudoku cages and quick sum-45 parity rules.
+
 ### Isodoku
 
 ### Shape Sudoku
